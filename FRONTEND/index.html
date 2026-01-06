@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKING APP</title>
+    
+</head>
+<body style="padding: 10rem;">
+    <header><h1>Booking Appointment App</h1></header>
+    <main>
+     <form id="userForm">
+        <label for="username">User Name</label>
+        <input type="text" name="username" id="username" required>
+        <br><br>
+
+        <label for="phone" >Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+        <br><br>
+
+        <label for="email">Email Id</label>
+        <input type="email" name="email" id="email">
+         <br>
+         <button type="submit">Submit</button>
+    </form>
+
+
+    <br><br>
+    <h1>USERS!!</h1>
+    <div id="userList"></div>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js" referrerpolicy="no-referrer"></script>
+    <script src="index.js"></script>
+ 
+</body>
+</html>
